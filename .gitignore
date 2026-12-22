@@ -1,0 +1,9 @@
+# customers' design pictures: private, never upload
+orders/
+
+# test screenshots and logs
+evidence/
+
+# settings of the tools on this PC
+.claude/
+.impeccable/
