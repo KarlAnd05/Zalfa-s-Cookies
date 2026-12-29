@@ -3,8 +3,28 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Zalfa's Cookies</title>
-<meta name="claude:search" content="A small online cookie shop on a soft blush pink page with a chunky pink and cocoa wordmark and photos of Christmas and Valentine's cookie boxes. Shoppers add boxes to a cart, or design their own box: pick a size, choose or draw a cookie shape and paint the icing, then send the whole order as a WhatsApp message. Like a bakery e-shop with a cookie decorating game and WhatsApp checkout.">
+<title>Zalfa's Cookies | Homemade &amp; Custom Cookie Boxes in Lebanon</title>
+<meta name="description" content="Homemade cookies in Lebanon, baked to order: iced and chocolate-dipped cookies, Valentine's and Christmas gift boxes. Design your own box, order on WhatsApp.">
+<link rel="icon" type="image/png" href="images/icon.png">
+<link rel="apple-touch-icon" href="images/icon.png">
+<!-- link preview for WhatsApp, Instagram… When the shop has its web address, put it in front of images/share.jpg
+     (https://your-address/images/share.jpg): the preview picture only works with the full address. -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Zalfa's Cookies">
+<meta property="og:title" content="Zalfa's Cookies">
+<meta property="og:description" content="Homemade cookies baked to order. Pick a box or design your own, then order on WhatsApp.">
+<meta property="og:image" content="images/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Zalfa's cookies logo beside open boxes of iced and chocolate Valentine's cookies">
+<meta name="twitter:card" content="summary_large_image">
+<!-- for Google: who the shop is, and one main address for the page (free hosts add things like ?i=1 to it) -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Bakery","name":"Zalfa's Cookies","description":"Homemade cookies baked to order in Lebanon: iced and chocolate-dipped cookies, gift boxes and custom cookie boxes.","telephone":"+9613292163","areaServed":{"@type":"Country","name":"Lebanon"}}
+</script>
+<script>
+if (location.protocol === 'https:') { const l = document.createElement('link'); l.rel = 'canonical'; l.href = location.origin + location.pathname.replace(/index\.html$/, ''); document.head.append(l); }
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Cookie&family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@900&display=swap" rel="stylesheet">
@@ -60,18 +80,18 @@ button,input,textarea{font:inherit;color:inherit}
 .d4{bottom:-4%;right:-4%;transform:rotate(-10deg)}
 @media(max-width:700px){.d2,.d3{display:none}.deco{width:150px}.d1{top:-40px;left:-50px}.d4{bottom:-50px;right:-40px}}
 
-/* christmas band */
-.xmas{background:var(--candy);overflow:hidden;text-align:center;padding:72px 0 80px;
-  background-image:radial-gradient(circle,rgba(195,18,31,.18) 1.6px,transparent 2px),radial-gradient(circle,rgba(63,125,75,.16) 2px,transparent 2.5px);
+/* season band: Valentine's */
+.season{background:var(--candy);overflow:hidden;text-align:center;padding:72px 0 80px;
+  background-image:radial-gradient(circle,rgba(195,18,31,.18) 1.6px,transparent 2px),radial-gradient(circle,rgba(209,79,111,.2) 2px,transparent 2.5px);
   background-size:54px 54px,78px 78px;background-position:0 0,20px 30px}
-.xmas .s{display:block;font:400 clamp(52px,8vw,84px)/1 var(--script);color:var(--red)}
-.xmas .d{display:block;font:900 clamp(56px,11vw,124px)/.9 var(--serif);color:var(--red);letter-spacing:.01em}
+.season .s{display:block;font:400 clamp(52px,8vw,84px)/1 var(--script);color:var(--red)}
+.season .d{display:block;font:900 clamp(56px,11vw,124px)/.9 var(--serif);color:var(--red);letter-spacing:.01em}
 .rib{display:inline-block;margin:22px 0 12px;background:var(--red);color:#fff;font-weight:700;font-size:14px;letter-spacing:.16em;padding:10px 26px;border-radius:999px}
 .caps{display:block;font-weight:600;font-size:13px;letter-spacing:.2em;color:var(--wine);margin-bottom:26px}
-.xmas .btn{background:var(--red);border-color:var(--red);color:#fff}
-.xmas .btn:hover{background:#a50f1a}
-.xmas .photo{margin:44px auto 0;max-width:960px;border:10px solid #fff;box-shadow:0 18px 40px rgba(140,42,53,.18);transform:rotate(-1deg)}
-.xmas .photo img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.season .btn{background:var(--red);border-color:var(--red);color:#fff}
+.season .btn:hover{background:#a50f1a}
+.season .photo{margin:44px auto 0;max-width:960px;border:10px solid #fff;box-shadow:0 18px 40px rgba(140,42,53,.18);transform:rotate(-1deg)}
+.season .photo img{width:100%;aspect-ratio:3/2;object-fit:cover}
 
 /* shop */
 section.pad{padding:80px 0}
@@ -145,6 +165,18 @@ h2{font:400 clamp(36px,5vw,52px)/1.05 var(--logo);color:var(--cocoa);margin:0}
 .row .lbl{font-size:14px;font-weight:600;color:var(--taupe);margin-right:4px}
 .stage .bar{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:12px}
 #txt-row[hidden]{display:none}
+.pickhead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 16px;margin-bottom:12px}
+.pickhead h3{margin:0}
+.pickhead a{font-weight:600;font-size:14px;color:var(--pink-t);padding:6px 0}
+.ready{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.rc{background:#fff;border:2px solid transparent;border-radius:12px;padding:8px;display:flex;flex-direction:column;align-items:center;gap:8px}
+.rc.on{border-color:var(--cocoa)}
+.rc .pickit{border:0;background:none;padding:0;width:100%;flex:1;cursor:pointer;font-weight:600;font-size:14px;line-height:1.25;border-radius:8px}
+.rc .pickit:disabled{cursor:not-allowed}
+.rc img{width:100%;max-width:170px;height:auto;margin:0 auto 6px;filter:drop-shadow(2px 4px 5px rgba(72,46,33,.25))}
+.rc .step output{min-width:24px}
+.sub{font:400 30px/1.1 var(--logo);color:var(--cocoa);margin:32px 0 16px}
+@media(max-width:700px){.ready{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.rc{padding:6px 4px 8px}.rc .pickit{font-size:13px}.rc .step button{width:34px}.rc .step output{min-width:20px}}
 .addb .blk{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;background:var(--cocoa);color:var(--blush)}
 .addb .blk h3{color:var(--blush);margin:0}
 .addb .step{border-color:#fff}
@@ -163,6 +195,7 @@ h2{font:400 clamp(36px,5vw,52px)/1.05 var(--logo);color:var(--cocoa);margin:0}
 .designs img{width:56px;height:56px}
 .designs b{display:block;font-size:15px}
 .designs small{color:var(--taupe);font-size:13px}
+@media(max-width:560px){.designs li{grid-template-columns:56px minmax(0,1fr) auto;gap:8px 12px}.designs li>div:not(.step){grid-column:2/-1}.designs .step{grid-column:2;justify-self:start}}
 .boxfoot{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:end;margin-top:16px}
 .boxfoot label{display:block;font-weight:600;font-size:14px;margin-bottom:6px;color:var(--cocoa)}
 .boxfoot textarea{min-height:52px;resize:vertical}
@@ -259,7 +292,7 @@ fieldset{border:0;padding:0;margin:0 0 14px}
   <div class="wrap">
     <a class="brand" href="#top">Zalfa's <span>cookies</span></a>
     <nav aria-label="Main">
-      <a href="#shop">Shop</a><a href="#custom">Design your own</a><a href="#christmas">Christmas</a><a href="#how">How to order</a>
+      <a href="#shop">Shop</a><a href="#custom">Design your own</a><a href="#valentine">Valentine's</a><a href="#how">How to order</a>
     </nav>
     <button class="cart-btn" id="open-cart" type="button" aria-haspopup="dialog">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7h12l-1.2 12.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8z"/><path d="M9 7V6a3 3 0 0 1 6 0v1"/></svg>
@@ -275,8 +308,8 @@ fieldset{border:0;padding:0;margin:0 0 14px}
   <div class="deco d3" data-art="scallop"></div>
   <div class="deco d4" data-art="ginger"></div>
   <div>
-    <h1>Zalfa's<span>cookies</span></h1>
-    <p class="tag">Homemade with a mother's love, baked to order and boxed for every occasion.</p>
+    <h1>Zalfa's <span>cookies</span></h1>
+    <p class="tag">Homemade in Lebanon with a mother's love, baked to order and boxed for every occasion.</p>
     <div class="btns">
       <a class="btn" href="#shop">Shop cookies</a>
       <a class="btn ghost" href="#custom">Design your own box</a>
@@ -285,14 +318,14 @@ fieldset{border:0;padding:0;margin:0 0 14px}
   </div>
 </section>
 
-<section class="xmas" id="christmas">
+<section class="season" id="valentine">
   <div class="wrap">
-    <span class="s">Christmas</span>
+    <span class="s">Valentine's</span>
     <span class="d">COOKIES</span>
-    <span class="rib">ORDERS ARE NOW OPEN!</span>
-    <span class="caps">QUANTITIES ARE LIMITED</span>
-    <button class="btn" type="button" id="see-xmas">See Christmas boxes</button>
-    <div class="photo"><img src="images/xmas-collection.jpg" alt="Zalfa's Christmas gift boxes with ribbons and a basket of wrapped iced cookie pops"></div>
+    <span class="rib">MADE WITH LOVE</span>
+    <span class="caps">HOMEMADE &amp; BAKED TO ORDER</span>
+    <button class="btn" type="button" id="see-season">See Valentine's boxes</button>
+    <div class="photo"><img src="images/val-love.jpg" alt="Zalfa's Valentine's boxes: iced heart cookies, jam-filled hearts and chocolate letters spelling LOVE"></div>
   </div>
 </section>
 
@@ -303,16 +336,21 @@ fieldset{border:0;padding:0;margin:0 0 14px}
       <div class="filters" role="group" aria-label="Filter cookies" id="filters"></div>
     </div>
     <div class="grid" id="grid"></div>
-    <p class="sample">Prices are samples: set the real ones in the product list in the page.</p>
+    <p class="sample" data-nosnippet>Prices are samples: set the real ones in the product list in the page.</p>
   </div>
 </section>
 
 <section class="pad custom" id="custom">
   <div class="wrap">
-    <div class="head"><div><h2>Design your own box</h2><p>Pick a box size, choose a cookie shape or draw your own, then paint the icing. Add each design to your box until it's full.</p></div></div>
+    <div class="head"><div><h2>Design your own box</h2><p>Pick a box size, then fill it with Zalfa's cookies, cookies you paint yourself, or a mix of both.</p></div></div>
+    <div class="blk"><h3>Box size</h3><div class="opts" id="sizes"></div></div>
+    <div class="blk">
+      <div class="pickhead"><h3>Pick Zalfa's cookies</h3><a id="pick-fill" href="#your-box"></a></div>
+      <div class="ready" id="ready"></div>
+    </div>
+    <h3 class="sub">Or paint your own</h3>
     <div class="studio">
       <div class="setup">
-        <div class="blk"><h3>Box size</h3><div class="opts" id="sizes"></div></div>
         <div class="blk"><h3>Cookie shape</h3>
           <div class="opts" id="shapes"></div>
           <div class="own">
@@ -344,17 +382,17 @@ fieldset{border:0;padding:0;margin:0 0 14px}
       </div>
     </div>
 
-    <div class="boxview" aria-live="polite">
+    <div class="boxview" id="your-box" aria-live="polite">
       <div class="boxhead"><h3 id="box-title">Your box</h3><span class="fill" id="box-fill"></span></div>
       <div class="slots" id="slots"></div>
-      <p class="empty-box" id="box-empty">Your designs will appear here. Paint a cookie above and press "Add to my box".</p>
+      <p class="empty-box" id="box-empty">Your cookies will appear here. Pick some of Zalfa's cookies above, or paint your own.</p>
       <ul class="designs" id="designs"></ul>
       <div class="boxfoot">
         <div><label for="box-note">Notes for this box (optional)</label><textarea class="inp" id="box-note" placeholder="Theme, names, ribbon colour, the occasion…"></textarea></div>
-        <div class="btns"><button class="btn ghost small" type="button" id="fill-rest">Fill the rest with my last design</button><button class="btn" type="button" id="add-box">Add box to cart</button></div>
+        <div class="btns"><button class="btn ghost small" type="button" id="empty-out">Empty the box</button><button class="btn ghost small" type="button" id="fill-rest">Fill the rest with my last cookie</button><button class="btn" type="button" id="add-box">Add box to cart</button></div>
       </div>
     </div>
-    <p class="sample">Box prices are samples: set the real ones in the page.</p>
+    <p class="sample" data-nosnippet>Box prices are samples: set the real ones in the page.</p>
   </div>
 </section>
 
@@ -436,6 +474,13 @@ const WHATSAPP = '9613292163';      // number in international format, digits on
 const CURRENCY = '$';
 /* Ready boxes. photo is a file in the images folder. Prices are samples. */
 const PRODUCTS = [
+  {id:'val-hearts', cat:'valentine', name:'Love at first bite box', note:'Window box, 9 hearts', price:22, photo:'images/val-hearts.jpg', desc:'Iced and chocolate heart cookies. The perfect customizable gift for Valentine\'s Day.'},
+  {id:'val-love', cat:'valentine', name:'LOVE letters box', note:'Gift box', price:28, photo:'images/val-love.jpg', desc:'Chocolate L-O-V-E letter cookies on a bed of butter hearts.'},
+  {id:'val-heartbeat', cat:'valentine', name:'Heartbeat hearts box', note:'Kraft box', price:20, photo:'images/val-heartbeat.jpg', desc:'Red and white iced hearts with a heartbeat line.'},
+  {id:'val-duo', cat:'valentine', name:'Valentine duo', note:'2 boxes', price:35, photo:'images/val-duo.jpg', desc:'Chocolate-dipped hearts with sprinkles, plus a heartbeat hearts box.'},
+  {id:'val-day-box', cat:'valentine', name:'Happy Valentine\'s Day box', note:'Long gift box', price:18, photo:'images/val-day-box.jpg', desc:'Butter cookies half-dipped in chocolate with heart sprinkles.'},
+  {id:'val-big-heart', cat:'valentine', name:'Big heart cookie', note:'Each, gift-wrapped', price:8, photo:'images/val-big-heart.jpg', desc:'One large heart cookie covered in chocolate and candy hearts.'},
+  {id:'butter-box', cat:'everyday', name:'Butter cookie box', note:'Window box', price:15, photo:'images/butter-box.jpg', desc:'Sugared butter hearts and stars. Customizable for every occasion and event.'},
   {id:'xmas-iced-box', cat:'christmas', name:'Iced Christmas box', note:'Window box, 15 cookies', price:30, photo:'images/xmas-iced-box.jpg', desc:'Hand-iced trees, snowflakes, gingerbread men, Santa hats, bells and hearts.'},
   {id:'xmas-santa-box', cat:'christmas', name:'Santa & snowflake box', note:'Kraft box', price:28, photo:'images/xmas-santa-box.jpg', desc:'Iced Santa hats, red stars, trees and snowflakes with drawn Santa faces.'},
   {id:'xmas-choc-box', cat:'christmas', name:'Chocolate Christmas box', note:'Window box, 15 cookies', price:30, photo:'images/xmas-choc-box.jpg', desc:'Chocolate-dipped and drizzled trees, bells, hearts and a gingerbread man.'},
@@ -443,18 +488,29 @@ const PRODUCTS = [
   {id:'butter-shapes', cat:'christmas', name:'Butter Christmas shapes', note:'Kraft box', price:18, photo:'images/butter-shapes.jpg', desc:'Plain butter cookies: stars, trees, gingerbread men and stockings.'},
   {id:'xmas-trio', cat:'christmas', name:'Christmas trio', note:'3 boxes', price:70, photo:'images/xmas-trio.jpg', desc:'One iced box, one chocolate box and one plain butter box.'},
   {id:'xmas-gift', cat:'christmas', name:'Christmas gift box', note:'With ribbon and Zalfa\'s label', price:35, photo:'images/xmas-gift.jpg', desc:'A window box of chocolate-dipped cookies tied with a Merry Christmas ribbon.'},
-  {id:'cookie-pops', cat:'christmas', name:'Iced cookie pops', note:'Each, wrapped with a bow', price:4, photo:'images/cookie-pops.jpg', desc:'Santa, tree, snowman and wreath cookies on a stick. Lovely for baskets and parties.'},
-  {id:'val-hearts', cat:'valentine', name:'Love at first bite box', note:'Window box, 9 hearts', price:22, photo:'images/val-hearts.jpg', desc:'Iced and chocolate heart cookies. The perfect customizable gift for Valentine\'s Day.'},
-  {id:'val-love', cat:'valentine', name:'LOVE letters box', note:'Gift box', price:28, photo:'images/val-love.jpg', desc:'Chocolate L-O-V-E letter cookies on a bed of butter hearts.'},
-  {id:'val-heartbeat', cat:'valentine', name:'Heartbeat hearts box', note:'Kraft box', price:20, photo:'images/val-heartbeat.jpg', desc:'Red and white iced hearts with a heartbeat line.'},
-  {id:'val-duo', cat:'valentine', name:'Valentine duo', note:'2 boxes', price:35, photo:'images/val-duo.jpg', desc:'Chocolate-dipped hearts with sprinkles, plus a heartbeat hearts box.'},
-  {id:'val-day-box', cat:'valentine', name:'Happy Valentine\'s Day box', note:'Long gift box', price:18, photo:'images/val-day-box.jpg', desc:'Butter cookies half-dipped in chocolate with heart sprinkles.'},
-  {id:'val-big-heart', cat:'valentine', name:'Big heart cookie', note:'Each, gift-wrapped', price:8, photo:'images/val-big-heart.jpg', desc:'One large heart cookie covered in chocolate and candy hearts.'},
-  {id:'butter-box', cat:'everyday', name:'Butter cookie box', note:'Window box', price:15, photo:'images/butter-box.jpg', desc:'Sugared butter hearts and stars. Customizable for every occasion and event.'}
+  {id:'cookie-pops', cat:'christmas', name:'Iced cookie pops', note:'Each, wrapped with a bow', price:4, photo:'images/cookie-pops.jpg', desc:'Santa, tree, snowman and wreath cookies on a stick. Lovely for baskets and parties.'}
 ];
-const CATS = [['all','All'],['christmas','Christmas'],['valentine','Valentine\'s'],['everyday','Everyday']];
+const CATS = [['all','All'],['valentine','Valentine\'s'],['everyday','Everyday'],['christmas','Christmas']];
 /* Design-your-own box sizes. Prices are samples. */
 const BOXES = [{k:'S', n:6, price:15}, {k:'M', n:12, price:25}, {k:'L', n:24, price:45}, {k:'XL', n:36, price:65}];
+/* Zalfa's own cookies, to pick one by one for a custom box. The photo is images/cookies/<id>.png */
+const READY = [
+  {id:'holly-wreath', name:'Holly wreath', dough:'Butter', look:['white icing', 'green leaves', 'red berries']},
+  {id:'gingerbread-man', name:'Gingerbread man', dough:'Chocolate', look:['white icing']},
+  {id:'white-gingerbread', name:'White-dipped man', dough:'Butter', look:['white chocolate', 'red and green pearls']},
+  {id:'santa-hat', name:'Santa hat', dough:'Butter', look:['dark chocolate', 'red and white sprinkles']},
+  {id:'mitten', name:'Mitten', dough:'Butter', look:['dark chocolate', 'red and white pearls']},
+  {id:'angel', name:'Angel', dough:'Butter', look:['dark chocolate', 'white pearls']},
+  {id:'snowflake', name:'Snowflake', dough:'Butter', look:['white chocolate', 'red pearls']},
+  {id:'white-tree', name:'White tree', dough:'Chocolate', look:['white chocolate', 'gold star', 'green sprinkles']},
+  {id:'gold-star-tree', name:'Gold star tree', dough:'Butter', look:['dark chocolate', 'gold star', 'red pearls']},
+  {id:'pearl-tree', name:'Pearl tree', dough:'Butter', look:['dark chocolate', 'red and white pearls']},
+  {id:'bell-red-green', name:'Holiday bell', dough:'Butter', look:['dark chocolate', 'red and green pearls']},
+  {id:'bell-dipped', name:'Dipped bell', dough:'Butter', look:['dark chocolate', 'red pearls']},
+  {id:'chocolate-star', name:'Chocolate star', dough:'Butter', look:['covered in dark chocolate']},
+  {id:'candy-cane-star', name:'Candy cane star', dough:'Butter', look:['dark chocolate', 'candy cane', 'red pearls']},
+  {id:'six-point-star', name:'Six-point star', dough:'Butter', look:['dark chocolate', 'green trees']}
+];
 /* ======================================= */
 
 const $ = s => document.querySelector(s);
@@ -481,7 +537,9 @@ const save = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)) } catc
 let cart = load('zalfa-cart') || {};
 if (!cart.std) cart = {std: cart, custom: []};
 for (const id in cart.std) if (!PRODUCTS.some(p => p.id === id) || !(cart.std[id] > 0)) delete cart.std[id];
-cart.custom = (cart.custom || []).filter(b => b && b.designs && b.designs.length);
+/* boxes saved in a cart always get today's price; a size that is no longer sold is dropped */
+cart.custom = (cart.custom || []).filter(b => b && b.designs && b.designs.length && BOXES.some(s => s.k === b.size));
+cart.custom.forEach(b => { b.price = BOXES.find(s => s.k === b.size).price; });
 let filter = 'all';
 
 /* ---- shop render ---- */
@@ -497,7 +555,7 @@ function renderGrid() {
 function lines() {
   const L = [];
   PRODUCTS.forEach(p => { const n = cart.std[p.id]; if (n) L.push({key:p.id, name:p.name, note:p.note, price:p.price, n, thumb:`<div class="thumb"><img src="${esc(p.photo)}" alt=""></div>`}); });
-  cart.custom.forEach(b => L.push({key:b.key, name:`Custom box ${b.size}`, note:`${b.n} cookies · ${plural(b.designs.length, 'design')}`, price:b.price, n:b.qty, box:b, thumb:`<div class="thumb box"><img src="${esc(b.designs[0].img)}" alt=""></div>`}));
+  cart.custom.forEach(b => L.push({key:b.key, name:`Custom box ${b.size}`, note:`${b.n} cookies · ${plural(b.designs.length, 'kind')}`, price:b.price, n:b.qty, box:b, thumb:`<div class="thumb box"><img src="${esc(b.designs[0].img)}" alt=""></div>`}));
   return L;
 }
 const count = () => lines().reduce((a, l) => a + l.n, 0);
@@ -505,7 +563,7 @@ const total = () => lines().reduce((a, l) => a + l.n * l.price, 0);
 let sheetSig = '';
 function renderCart() {
   const L = lines();
-  $('#lines').innerHTML = L.map(l => `<li>${l.thumb}<div><b>${esc(l.name)}</b><small>${esc(l.note)} · ${money(l.price)}</small></div><div class="r">${stepper(l.key, l.n, 'c')}<button class="rm" type="button" data-act="rm" data-id="${esc(l.key)}">Remove</button></div></li>`).join('');
+  $('#lines').innerHTML = L.map(l => `<li>${l.thumb}<div><b>${esc(l.name)}</b><small>${esc(l.note)} · ${money(l.price)}</small></div><div class="r">${stepper(l.key, l.n, 'c')}${l.box ? `<button class="rm" type="button" data-act="edit" data-id="${esc(l.key)}">Change cookies</button>` : ''}<button class="rm" type="button" data-act="rm" data-id="${esc(l.key)}">Remove</button></div></li>`).join('');
   const empty = !L.length;
   $('#empty').hidden = !empty; $('#details').hidden = empty;
   $('#total').textContent = money(total());
@@ -519,6 +577,7 @@ function renderCart() {
 function render() {
   const k = document.activeElement && document.activeElement.dataset.k;
   renderFilters(); renderGrid(); renderCart(); save('zalfa-cart', cart);
+  if (box.edit) renderBox();   /* the box being changed may have just left the cart */
   if (k) { const el = document.querySelector(`[data-k="${k}"]`) || document.querySelector(`[data-k="${k.replace('dec','inc')}"]`); if (el) el.focus({preventScroll:true}); }
 }
 
@@ -534,13 +593,14 @@ document.addEventListener('click', e => {
   const b = e.target.closest('[data-act],[data-f]'); if (!b) return;
   if (b.dataset.f) { filter = b.dataset.f; render(); return; }
   const id = b.dataset.id;
+  if (b.dataset.act === 'edit') { editBox(id); return; }
   if (b.dataset.act === 'inc') { changeQty(id, 1); const p = PRODUCTS.find(x => x.id === id); if (p && cart.std[id] === 1) toast(`${p.name} added`); }
   if (b.dataset.act === 'dec') changeQty(id, -1);
   if (b.dataset.act === 'rm') { cart.custom = cart.custom.filter(x => x.key !== id); delete cart.std[id]; }
   $('#sent').hidden = true;
   render();
 });
-$('#see-xmas').addEventListener('click', () => { filter = 'christmas'; render(); $('#shop').scrollIntoView(); });
+$('#see-season').addEventListener('click', () => { filter = 'valentine'; render(); $('#shop').scrollIntoView(); });
 
 /* ================= COOKIE DESIGNER ================= */
 const N = 600;
@@ -570,9 +630,9 @@ const SPRINKLE = ['#FFFFFF','#F4A6B9','#C3121F','#F5D36B','#2F7A43','#9CC9E8','#
 
 const st = {box: 'M', shape: 'heart', shapeName: 'Heart', dough: 0, tool: 'brush', color: 1, custom: '#E685A8', size: 1, qty: 1};
 let saved = load('zalfa-box') || {};
-let box = {designs: saved.designs || [], note: saved.note || ''};
+let box = {designs: saved.designs || [], note: saved.note || '', edit: saved.edit || ''};   /* edit: key of the cart box being changed */
 if (BOXES.some(b => b.k === saved.size)) st.box = saved.size;
-const saveBox = () => save('zalfa-box', {size: st.box, designs: box.designs, note: box.note});
+const saveBox = () => save('zalfa-box', {size: st.box, designs: box.designs, note: box.note, edit: box.edit});
 let used = new Set();
 let mask, dough, icing, icingA = null, mode = 'paint', outline = [], down = false, last = null, undoS = [], redoS = [];
 
@@ -724,7 +784,7 @@ function renderControls() {
   $('#txt-row').hidden = st.tool !== 'text';
   $('#pick').addEventListener('input', e => { st.custom = e.target.value; st.color = -1; renderControls(); });
 }
-$('.studio').addEventListener('click', e => {
+$('#custom').addEventListener('click', e => {
   const t = e.target.closest('[data-box],[data-shape],[data-dough],[data-tool],[data-color],[data-size]'); if (!t) return;
   const d = t.dataset;
   if (d.box) { st.box = d.box; saveBox(); renderBox(); }
@@ -744,27 +804,63 @@ $('#wipe').addEventListener('click', () => { snap(); pc.clearRect(0, 0, N, N); u
 
 /* box */
 const boxSpec = () => BOXES.find(b => b.k === st.box);
+const editing = () => cart.custom.find(x => x.key === box.edit);
 const filled = () => box.designs.reduce((a, d) => a + d.count, 0);
 function exportDesign() {
   const e = document.createElement('canvas'); e.width = e.height = 300; const c = e.getContext('2d');
   c.scale(300/N, 300/N); c.drawImage(dough, 0, 0); icingLayer(); c.drawImage(comp, 0, 0);
   return e.toDataURL('image/png');
 }
+/* Zalfa's own cookies: tap to add one to the box */
+$('#ready').innerHTML = READY.map(r => `<div class="rc" data-rc="${r.id}"><button class="pickit" type="button" data-pick="${r.id}" data-d="1" aria-label="Add one ${esc(r.name)}: ${esc(r.dough.toLowerCase())} dough, ${esc(r.look.join(', '))}"><img src="images/cookies/${r.id}.png" alt="${esc(r.name)} cookie" width="300" height="300" loading="lazy">${esc(r.name)}</button><div class="step"><button type="button" data-pick="${r.id}" data-d="-1" aria-label="One less ${esc(r.name)}">−</button><output>0</output><button type="button" data-pick="${r.id}" data-d="1" aria-label="One more ${esc(r.name)}">+</button></div></div>`).join('');
+$('#ready').addEventListener('click', e => {
+  const t = e.target.closest('[data-pick]'); if (!t) return;
+  const r = READY.find(x => x.id === t.dataset.pick), i = box.designs.findIndex(d => d.ready === r.id);
+  if (t.dataset.d === '1') {
+    if (filled() >= boxSpec().n) return;
+    if (i < 0) box.designs.push({ready: r.id, img: `images/cookies/${r.id}.png`, shape: r.name, dough: r.dough, colors: r.look, count: 1});
+    else box.designs[i].count++;
+    if (filled() === boxSpec().n) toast('Your box is full');
+  } else if (i >= 0 && --box.designs[i].count <= 0) box.designs.splice(i, 1);
+  saveBox(); renderBox();
+});
+function renderReady(left) {
+  document.querySelectorAll('[data-rc]').forEach(el => {
+    const d = box.designs.find(x => x.ready === el.dataset.rc), n = d ? d.count : 0;
+    el.classList.toggle('on', n > 0); el.querySelector('output').textContent = n;
+    el.querySelectorAll('[data-pick]').forEach(b => { b.disabled = b.dataset.d === '1' ? left <= 0 : !n; });
+  });
+}
+/* put a box from the cart back in the builder; the one in the cart stays as it is until the changes are saved */
+function editBox(key) {
+  const b = cart.custom.find(x => x.key === key); if (!b) return;
+  closeCart(); $('#your-box').scrollIntoView();
+  if (box.edit === key) return;
+  if (box.designs.length) { toast('Finish or empty this box first'); return; }
+  box = {designs: b.designs.map(d => ({...d})), note: b.note || '', edit: key};
+  st.box = b.size; $('#box-note').value = box.note; saveBox(); renderBox();
+}
+function newBox() { box = {designs: [], note: '', edit: ''}; $('#box-note').value = ''; saveBox(); renderBox(); }
+$('#empty-out').addEventListener('click', newBox);
 function renderBox() {
-  const b = boxSpec(), f = filled(), left = b.n - f;
-  $('#box-title').textContent = `Your box · ${b.k} · ${money(b.price)}`;
+  const b = boxSpec(), f = filled(), left = b.n - f, ed = editing();
+  renderReady(left);
+  $('#pick-fill').textContent = `${f} of ${b.n} cookies · see my box`;
+  $('#empty-out').hidden = !box.designs.length && !ed; $('#empty-out').textContent = ed ? 'Cancel changes' : 'Empty the box';
+  $('#box-title').textContent = `${ed ? 'Changing your box' : 'Your box'} · ${b.k} · ${money(b.price)}`;
   const fe = $('#box-fill'); fe.textContent = f > b.n ? `${f} of ${b.n} cookies: remove ${f - b.n}` : `${f} of ${b.n} cookies`; fe.classList.toggle('over', f > b.n);
   const slots = []; box.designs.forEach(d => { for (let i = 0; i < d.count; i++) slots.push(d.img); });
   $('#slots').innerHTML = Array.from({length: Math.max(b.n, f)}, (_, i) => slots[i] ? `<div class="slot on"><img src="${esc(slots[i])}" alt=""></div>` : '<div class="slot"></div>').join('');
   $('#box-empty').hidden = box.designs.length > 0;
-  $('#designs').innerHTML = box.designs.map((d, i) => `<li><img src="${esc(d.img)}" alt="Design ${i+1}"><div><b>Design ${i+1}</b><small>${esc(d.shape)}, ${esc(d.dough.toLowerCase())} dough${d.colors.length ? ', ' + esc(d.colors.join(', ')) : ''}</small></div><div class="step"><button type="button" data-dd="dec" data-i="${i}" aria-label="One less">−</button><output>${d.count}</output><button type="button" data-dd="inc" data-i="${i}" aria-label="One more" ${left <= 0 ? 'disabled' : ''}>+</button></div><button class="rm" type="button" data-dd="rm" data-i="${i}">Remove</button></li>`).join('');
+  let k = 0;   /* only painted cookies are numbered */
+  $('#designs').innerHTML = box.designs.map((d, i) => `<li><img src="${esc(d.img)}" alt=""><div><b>${d.ready ? esc(d.shape) : 'Design ' + ++k}</b><small>${d.ready ? '' : esc(d.shape) + ', '}${esc(d.dough.toLowerCase())} dough${d.colors.length ? ', ' + esc(d.colors.join(', ')) : ''}</small></div><div class="step"><button type="button" data-dd="dec" data-i="${i}" aria-label="One less">−</button><output>${d.count}</output><button type="button" data-dd="inc" data-i="${i}" aria-label="One more" ${left <= 0 ? 'disabled' : ''}>+</button></div><button class="rm" type="button" data-dd="rm" data-i="${i}">Remove</button></li>`).join('');
   st.qty = Math.max(1, Math.min(st.qty, Math.max(left, 1)));
   $('#n-out').textContent = st.qty;
   $('#n-dec').disabled = st.qty <= 1; $('#n-inc').disabled = st.qty >= left;
   $('#add-design').disabled = left <= 0; $('#add-design').textContent = left <= 0 ? 'Box is full' : `Add ${st.qty} to my box`;
   $('#fill-rest').hidden = !box.designs.length || left <= 0;
   $('#add-box').disabled = f !== b.n;
-  $('#add-box').textContent = f === b.n ? `Add box to cart · ${money(b.price)}` : left > 0 ? `Add ${plural(left, 'more cookie')} to finish` : 'Too many cookies in the box';
+  $('#add-box').textContent = f === b.n ? `${ed ? 'Save changes' : 'Add box to cart'} · ${money(b.price)}` : left > 0 ? `Add ${plural(left, 'more cookie')} to finish` : 'Too many cookies in the box';
   renderControls();
 }
 $('#n-dec').addEventListener('click', () => { st.qty--; renderBox(); });
@@ -791,9 +887,10 @@ $('#box-note').value = box.note;
 $('#box-note').addEventListener('input', e => { box.note = e.target.value; saveBox(); });
 $('#add-box').addEventListener('click', () => {
   const b = boxSpec(); if (filled() !== b.n) return;
-  cart.custom.push({key: 'box-' + Date.now(), size: b.k, n: b.n, price: b.price, qty: 1, designs: box.designs, note: box.note.trim()});
-  box = {designs: [], note: ''}; $('#box-note').value = ''; saveBox(); renderBox(); render();
-  toast('Your custom box is in the cart');
+  const old = editing(), nb = {key: 'box-' + Date.now(), size: b.k, n: b.n, price: b.price, qty: old ? old.qty : 1, designs: box.designs, note: box.note.trim()};
+  if (old) cart.custom[cart.custom.indexOf(old)] = nb; else cart.custom.push(nb);
+  newBox(); render();
+  toast(old ? 'Your box in the cart is updated' : 'Your custom box is in the cart');
 });
 
 /* design picture for WhatsApp */
@@ -819,10 +916,11 @@ async function makeSheet() {
     y += 70;
     for (let i = 0; i < b.designs.length; i++) {
       const d = b.designs[i], cx = pad + (i % per)*(T + G), cy = y + Math.floor(i/per)*(T + 62);
-      k++;
-      x.fillStyle = '#FFFFFF'; x.fillRect(cx, cy, T, T);
-      const im = await loadImg(d.img); if (im) x.drawImage(im, cx + 10, cy + 10, T - 20, T - 20);
-      x.fillStyle = '#3A2A26'; x.font = '600 24px Montserrat, Arial, sans-serif'; x.fillText(`Design ${k}  ×${d.count}`, cx, cy + T + 34);
+      if (!d.ready) k++;
+      x.fillStyle = d.ready ? '#FDE5EE' : '#FFFFFF'; x.fillRect(cx, cy, T, T);
+      /* a page opened straight from a folder may not draw photo files into a picture: the name is still written */
+      const im = d.ready && location.protocol === 'file:' ? null : await loadImg(d.img); if (im) x.drawImage(im, cx + 10, cy + 10, T - 20, T - 20);
+      x.fillStyle = '#3A2A26'; x.font = '600 24px Montserrat, Arial, sans-serif'; x.fillText(`${d.ready ? d.shape : 'Design ' + k}  ×${d.count}`, cx, cy + T + 34, T);
     }
     y += rows[bi]*(T + 62) + 10;
   }
@@ -922,7 +1020,7 @@ function message(picLink) {
     if (!l.box) { L.push(`• ${l.n} × ${l.name} (${l.note}) – ${money(l.n * l.price)}`); return; }
     const b = l.box;
     L.push(`• ${b.qty} × Custom box ${b.size} (${b.n} cookies) – ${money(b.qty * b.price)}`);
-    b.designs.forEach(d => { k++; L.push(`   – Design ${k} ×${d.count}: ${d.shape}, ${d.dough.toLowerCase()} dough${d.colors.length ? ', ' + d.colors.join(', ') : ', plain'}`); });
+    b.designs.forEach(d => { if (!d.ready) k++; L.push(`   – ${d.ready ? d.shape : 'Design ' + k} ×${d.count}: ${d.ready ? '' : d.shape + ', '}${d.dough.toLowerCase()} dough${d.colors.length ? ', ' + d.colors.join(', ') : ', plain'}`); });
     if (b.note) L.push(`   – Box note: ${b.note}`);
   });
   L.push('', `Total: ${money(total())}`, '', `Name: ${$('#f-name').value.trim()}`, `${way()}${way() === 'Delivery' ? ': ' + $('#f-addr').value.trim().replace(/\s*\n\s*/g, ', ') : ''}`);
